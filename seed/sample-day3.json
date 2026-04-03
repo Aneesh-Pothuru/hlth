@@ -1,0 +1,132 @@
+{
+  "date": "2026-04-03",
+  "sleep": {
+    "oura_sleep_score": 88,
+    "total_sleep_seconds": 29700,
+    "deep_sleep_seconds": 5700,
+    "light_sleep_seconds": 14400,
+    "rem_sleep_seconds": 7500,
+    "awake_seconds": 2100,
+    "efficiency": 93.2,
+    "latency_seconds": 480,
+    "restlessness": 0.18,
+    "bedtime_start": "2026-04-02T22:45:00",
+    "bedtime_end": "2026-04-03T07:00:00",
+    "breathing_rate": 14.2,
+    "lowest_hr": 46,
+    "avg_hr": 53.1,
+    "avg_hrv_rmssd": 52.8,
+    "skin_temp_deviation": -0.05,
+    "ah_time_in_bed_seconds": 30600,
+    "ah_time_asleep_seconds": 28800,
+    "ah_rem_seconds": 7200,
+    "ah_core_seconds": 14400,
+    "ah_deep_seconds": 5400
+  },
+  "heart": {
+    "resting_hr": 51,
+    "lowest_rhr": 46,
+    "avg_hrv_rmssd": 52.8,
+    "ah_avg_hrv_sdnn": 58.4,
+    "vo2_max": 42.5,
+    "walking_hr": 76
+  },
+  "activity": {
+    "oura_activity_score": 82,
+    "steps": 11200,
+    "distance_meters": 8600,
+    "flights_climbed": 14,
+    "active_calories": 620,
+    "total_calories": 2720,
+    "resting_calories": 2100,
+    "low_intensity_minutes": 210,
+    "medium_intensity_minutes": 55,
+    "high_intensity_minutes": 35,
+    "inactive_minutes": 420,
+    "met_minutes": 1450,
+    "stand_hours": 12,
+    "exercise_minutes": 55
+  },
+  "workouts": [
+    {
+      "workout_type": "strength_training",
+      "start_time": "2026-04-03T07:30:00",
+      "end_time": "2026-04-03T08:30:00",
+      "duration_seconds": 3600,
+      "active_calories": 280,
+      "total_calories": 340,
+      "avg_hr": 125,
+      "max_hr": 158,
+      "intensity": "medium",
+      "source": "apple_health"
+    },
+    {
+      "workout_type": "walking",
+      "start_time": "2026-04-03T12:30:00",
+      "end_time": "2026-04-03T13:00:00",
+      "duration_seconds": 1800,
+      "active_calories": 120,
+      "distance_meters": 2800,
+      "avg_hr": 98,
+      "intensity": "low",
+      "source": "apple_health"
+    }
+  ],
+  "body": {
+    "weight_kg": 75.1,
+    "bmi": 23.4,
+    "body_fat_pct": 15.5,
+    "lean_body_mass_kg": 63.5,
+    "body_temp_celsius": 36.7
+  },
+  "nutrition": {
+    "calories": 2500,
+    "protein_g": 175,
+    "carbs_g": 245,
+    "fat_g": 82,
+    "fiber_g": 32,
+    "sugar_g": 38,
+    "sodium_mg": 2300,
+    "caffeine_mg": 160,
+    "water_ml": 3200,
+    "vitamin_d_iu": 1000,
+    "vitamin_c_mg": 95,
+    "iron_mg": 14,
+    "calcium_mg": 1100,
+    "magnesium_mg": 420,
+    "potassium_mg": 3500,
+    "omega3_mg": 2000,
+    "zinc_mg": 12
+  },
+  "respiratory": {
+    "avg_respiratory_rate": 14.0,
+    "avg_spo2": 98.1,
+    "spo2_variation": 0.9,
+    "breathing_regularity": 97
+  },
+  "stress": {
+    "oura_stress_level": 28,
+    "stress_episodes": 1,
+    "resilience_level": "excellent",
+    "mindfulness_minutes": 20,
+    "state_of_mind": "focused and energetic"
+  },
+  "oura_scores": {
+    "readiness_score": 88,
+    "readiness_temp_contrib": 92,
+    "readiness_hrv_contrib": 88,
+    "readiness_rhr_contrib": 92,
+    "readiness_recovery_contrib": 90,
+    "readiness_sleep_contrib": 86,
+    "readiness_activity_contrib": 82,
+    "sleep_score": 88,
+    "activity_score": 82
+  },
+  "mobility": {
+    "walking_speed_kmh": 5.5,
+    "step_length_cm": 73,
+    "walking_asymmetry_pct": 4.2,
+    "double_support_pct": 27.0,
+    "walking_steadiness": "ok"
+  }
+}

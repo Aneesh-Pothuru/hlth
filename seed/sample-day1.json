@@ -1,0 +1,116 @@
+{
+  "date": "2026-04-01",
+  "sleep": {
+    "oura_sleep_score": 82,
+    "total_sleep_seconds": 27000,
+    "deep_sleep_seconds": 4800,
+    "light_sleep_seconds": 13200,
+    "rem_sleep_seconds": 6600,
+    "awake_seconds": 2400,
+    "efficiency": 91.8,
+    "latency_seconds": 720,
+    "restlessness": 0.25,
+    "bedtime_start": "2026-03-31T23:00:00",
+    "bedtime_end": "2026-04-01T06:50:00",
+    "breathing_rate": 14.8,
+    "lowest_hr": 47,
+    "avg_hr": 54.2,
+    "avg_hrv_rmssd": 48.5,
+    "skin_temp_deviation": -0.12,
+    "ah_time_in_bed_seconds": 28200,
+    "ah_time_asleep_seconds": 26400,
+    "ah_rem_seconds": 6300,
+    "ah_core_seconds": 12600,
+    "ah_deep_seconds": 5100
+  },
+  "heart": {
+    "resting_hr": 52,
+    "lowest_rhr": 47,
+    "avg_hrv_rmssd": 48.5,
+    "ah_avg_hrv_sdnn": 55.2,
+    "vo2_max": 42.3,
+    "walking_hr": 78
+  },
+  "activity": {
+    "oura_activity_score": 75,
+    "steps": 9200,
+    "distance_meters": 7100,
+    "flights_climbed": 8,
+    "active_calories": 480,
+    "total_calories": 2580,
+    "resting_calories": 2100,
+    "low_intensity_minutes": 195,
+    "medium_intensity_minutes": 40,
+    "high_intensity_minutes": 25,
+    "inactive_minutes": 460,
+    "met_minutes": 1150,
+    "stand_hours": 11,
+    "exercise_minutes": 42
+  },
+  "workouts": [
+    {
+      "workout_type": "running",
+      "start_time": "2026-04-01T06:00:00",
+      "end_time": "2026-04-01T06:35:00",
+      "duration_seconds": 2100,
+      "active_calories": 310,
+      "total_calories": 350,
+      "avg_hr": 148,
+      "max_hr": 172,
+      "distance_meters": 5400,
+      "intensity": "high",
+      "source": "oura"
+    }
+  ],
+  "body": {
+    "weight_kg": 75.5,
+    "bmi": 23.6,
+    "body_fat_pct": 15.8,
+    "lean_body_mass_kg": 63.6
+  },
+  "nutrition": {
+    "calories": 2350,
+    "protein_g": 155,
+    "carbs_g": 235,
+    "fat_g": 78,
+    "fiber_g": 30,
+    "sugar_g": 42,
+    "sodium_mg": 2200,
+    "caffeine_mg": 180,
+    "water_ml": 2800,
+    "vitamin_d_iu": 800,
+    "magnesium_mg": 380,
+    "calcium_mg": 1050,
+    "potassium_mg": 3100
+  },
+  "respiratory": {
+    "avg_respiratory_rate": 14.5,
+    "avg_spo2": 97.8,
+    "spo2_variation": 1.1,
+    "breathing_regularity": 96
+  },
+  "stress": {
+    "oura_stress_level": 32,
+    "stress_episodes": 1,
+    "resilience_level": "good",
+    "mindfulness_minutes": 10
+  },
+  "oura_scores": {
+    "readiness_score": 84,
+    "readiness_temp_contrib": 90,
+    "readiness_hrv_contrib": 82,
+    "readiness_rhr_contrib": 88,
+    "readiness_recovery_contrib": 85,
+    "readiness_sleep_contrib": 80,
+    "readiness_activity_contrib": 75,
+    "sleep_score": 82,
+    "activity_score": 75
+  },
+  "mobility": {
+    "walking_speed_kmh": 5.3,
+    "step_length_cm": 71,
+    "walking_asymmetry_pct": 4.8,
+    "double_support_pct": 27.5,
+    "walking_steadiness": "ok"
+  }
+}

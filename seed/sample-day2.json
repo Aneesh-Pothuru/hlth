@@ -1,0 +1,92 @@
+{
+  "date": "2026-04-02",
+  "sleep": {
+    "oura_sleep_score": 78,
+    "total_sleep_seconds": 24300,
+    "deep_sleep_seconds": 3600,
+    "light_sleep_seconds": 12600,
+    "rem_sleep_seconds": 5400,
+    "awake_seconds": 2700,
+    "efficiency": 87.5,
+    "latency_seconds": 900,
+    "restlessness": 0.35,
+    "bedtime_start": "2026-04-01T23:45:00",
+    "bedtime_end": "2026-04-02T06:40:00",
+    "breathing_rate": 15.1,
+    "lowest_hr": 49,
+    "avg_hr": 56.8,
+    "avg_hrv_rmssd": 42.1,
+    "skin_temp_deviation": 0.2
+  },
+  "heart": {
+    "resting_hr": 54,
+    "lowest_rhr": 49,
+    "avg_hrv_rmssd": 42.1,
+    "ah_avg_hrv_sdnn": 50.8,
+    "vo2_max": 42.1,
+    "walking_hr": 80
+  },
+  "activity": {
+    "oura_activity_score": 65,
+    "steps": 6800,
+    "distance_meters": 5200,
+    "flights_climbed": 5,
+    "active_calories": 320,
+    "total_calories": 2420,
+    "resting_calories": 2100,
+    "low_intensity_minutes": 160,
+    "medium_intensity_minutes": 20,
+    "high_intensity_minutes": 10,
+    "inactive_minutes": 530,
+    "met_minutes": 850,
+    "stand_hours": 9,
+    "exercise_minutes": 25
+  },
+  "body": {
+    "weight_kg": 75.3,
+    "bmi": 23.5,
+    "body_fat_pct": 15.6,
+    "lean_body_mass_kg": 63.6
+  },
+  "nutrition": {
+    "calories": 2100,
+    "protein_g": 130,
+    "carbs_g": 210,
+    "fat_g": 70,
+    "fiber_g": 22,
+    "sugar_g": 48,
+    "sodium_mg": 1900,
+    "caffeine_mg": 240,
+    "water_ml": 2200,
+    "magnesium_mg": 310,
+    "calcium_mg": 850
+  },
+  "respiratory": {
+    "avg_respiratory_rate": 15.0,
+    "avg_spo2": 97.5,
+    "spo2_variation": 1.3
+  },
+  "stress": {
+    "oura_stress_level": 45,
+    "stress_episodes": 3,
+    "resilience_level": "good"
+  },
+  "oura_scores": {
+    "readiness_score": 76,
+    "readiness_temp_contrib": 72,
+    "readiness_hrv_contrib": 70,
+    "readiness_rhr_contrib": 82,
+    "readiness_recovery_contrib": 78,
+    "readiness_sleep_contrib": 75,
+    "readiness_activity_contrib": 80,
+    "sleep_score": 78,
+    "activity_score": 65
+  },
+  "mobility": {
+    "walking_speed_kmh": 5.1,
+    "step_length_cm": 70,
+    "walking_asymmetry_pct": 5.5,
+    "double_support_pct": 28.2,
+    "walking_steadiness": "ok"
+  }
+}
